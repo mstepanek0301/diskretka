@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Relace &ndash; cvičení z diskrétní matematiky</title>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<p><a href="index.html">Diskrétní matematika</a><br/>8. cvičení &ndash; 19.11.2026
+<span class="print-only"><br/>mstepanek0301.github.io/diskretka</span>
+</p>
+<h1>Relace</h1>
+<h2>Ekvivalence</h2>
+<p>Máme množinu <var>M</var> a na ní relaci ~. Zjisti, jestli je ~ ekvivalence. Pokud je, zkus taky (klidně neformálně) popsat, co jsou její třídy ekvivalence.</p>
+<ol type="a">
+	<li><var>M</var> je množina uspořádaných dvojic celých čísel kromě (0, 0); (<var>a</var>, <var>b</var>) ~ (<var>c</var>, <var>d</var>), pokud <var>a</var><var>d</var> = <var>b</var><var>c</var>.</li>
+	<li><var>n</var> je kladné celé číslo, <var>M</var> je množina posloupností přirozených čísel délky <var>n</var>; <var>a</var> ~ <var>b</var>, pokud existuje permutace, která převádí <var>a</var> na <var>b</var>.</li>
+	<li><var>G</var> je graf, <var>M</var> je množina vrcholů <var>G</var>; <var>a</var> ~ <var>b</var>, pokud existuje cesta z <var>a</var> do <var>b</var> (počítá se i "cesta délky 0" z vrcholu do sebe).</li>
+	<li><var>M</var> je reálný vektorový prostor; <var>u</var> ~ <var>v</var>, pokud existuje <var>t</var> &gt; 0 takové, že <var>t</var><var>u</var> = <var>v</var>.</li>
+	<li><var>M</var> je množina reálných funkcí; <var>f</var> ~ <var>g</var>, pokud existuje <var>&epsilon;</var> &gt; 0 takové, že <var>f</var>(<var>x</var>) = <var>g</var>(<var>x</var>) pro všechna <var>x</var> &in; (&minus;<var>&epsilon;</var>, <var>&epsilon;</var>).</li>
+	<li>&#127798; <var>M</var> je množina posloupností racionálních čísel, které splňují Bolzano-Cauchyho podmínku (pro každé <var>&epsilon;</var> &gt; 0 existuje přirozené <var>n</var>, že pro všechna <var>k</var>, <var>l</var> &gt; <var>n</var> je |<var>a</var><sub><var>k</var></sub> &minus; <var>a</var><sub><var>l</var></sub>| &lt; <var>&epsilon;</var>); <var>a</var> ~ <var>b</var>, pokud pro každé <var>&epsilon;</var> &gt; 0 existuje přirozené <var>n</var>, že pro všechna <var>k</var>, <var>l</var> &gt; <var>n</var> je |<var>a</var><sub><var>k</var></sub> &minus; <var>b</var><sub><var>l</var></sub>| &lt; <var>&epsilon;</var>.</li>
+</ol>
+<h2>Částečné uspořádání</h2>
+<p>Máme množinu <var>M</var> a na ní relaci ≤. Zjisti, jestli je ≤ částečné uspořádání. Pokud je, je tam nějaký nejmenší/<wbr>největší/<wbr>minimální/<wbr>maximální prvek?. Co je nejdelší (anti)řetězec?</p>
+<ol type="a">
+	<li><var>M</var> je množina celých čísel větších než 1; <var>a</var> ≤ <var>b</var>, pokud <var>a</var> dělí <var>b</var>.</li>
+	<li><var>n</var> je kladné celé číslo, <var>M</var> je množina dvojic čísel z množiny {1, 2, &hellip; <var>n</var>}; (<var>a</var>, <var>b</var>) ≤ (<var>c</var>, <var>d</var>), pokud <var>a</var> ≤ <var>c</var> i <var>b</var> ≤ <var>d</var>.</li>
+	<li><var>G</var> je orientovaný graf bez cyklů, <var>M</var> je množina jeho vrcholů; <var>a</var> ≤ <var>b</var>, pokud existuje cesta z <var>a</var> do <var>b</var> (počítá se i "cesta délky 0" z vrcholu do sebe).</li>
+	<li><var>G</var> je souvislý graf, <var>M</var> je množina jeho souvislých podgrafů na všech vrcholech; <var>H</var> ≤ <var>K</var>, pokud hrany <var>H</var> jsou podmnožina hran <var>K</var>.</li>
+</ol>
+<h2>Těžší úlohy na zamyšlení</h2>
+<p>Tyto úlohy jsem ukradl od <a href="https://gimli.ms.mff.cuni.cz/~vitek/">Vítka</a><span class="print-only"> (https://gimli.ms.mff.cuni.cz/~vitek/)</span>, kterému tímto děkuji.</p>
+<ol type="a">
+	<li>Kolik existuje antisymetrických relací na tříprvkové množině?</li>
+	<li>Najdi největší <var>k</var> pro dané <var>n</var>, že každá relace <var>R</var> na <var>n</var>-prvkové množině velikosti aspoň <var>R</var> &cir; <var>R</var> je reflexivní.</li>
+	<li>Pro každé <var>n</var> &geq; 3 najdi nejmenší <var>k</var> takové, že existuje <var>k</var> ekvivalencí <var>e</var><sub>1</sub> až <var>e</var><sub><var>k</var></sub>, že <var>e</var><sub><var>i</var></sub> &ne; <var>A</var> &times; <var>A</var>, ale <var>e</var><sub>1</sub> &cup; &hellip; &cup; <var>e</var><sub><var>k</var></sub> = <var>A</var> &times; <var>A</var> (pokrývají tu množinu).</li>
+	<li>&#127798; Nechť <var>R</var> je relace na konečné množině <var>A</var>, která nemá žádné orientované cykly. Dokaž, že existuje jediná podmnožina <var>K</var> &subseteq; <var>A</var> taková, že žádné dva prvky z <var>K</var> nejsou v relaci <var>R</var>, ale pro každé <var>x</var> &in; <var>A</var> \ <var>K</var> existuje <var>k</var> &in; <var>K</var> takové, že (<var>x</var>, <var>k</var>) &in; <var>R</var>.</li>
+	<li>&#127798; Mějme ekvivalence <var>R</var>, <var>S</var> na nějaké množině. Dokaž, že <var>R</var> &cir; <var>S</var> je ekvivalence, právě když <var>R</var> &cir; <var>S</var> = <var>S</var> &cir; <var>R</var>.</li>
+</ol>
+<h2>Opakování</h2>
+<ol type="a">
+	<li>Hodíme šesti kostkami najednou. Jaká je střední hodnota počtu šestek? A jaká je střední hodnota součtu?</li>
+	<li>Kolik slov (posloupností písmen A&ndash;Z) délky 10 obsahuje slovo SEX jako souvislou podposloupnost?</li>
+	<li>Kolik koster má graf, který vznikne spojením dvou kružnic na <var>n</var> vrcholech o jeden vrchol?</li>
+</ol>
+</body>
+</html>
