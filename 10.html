@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Rovinné grafy a barvení &ndash; cvičení z diskrétní matematiky</title>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<p><a href="index.html">Diskrétní matematika</a><br/>10. cvičení &ndash; 10.12.2026</p>
+<h1>Rovinné grafy a barvení</h1>
+<p>Na domácí úkol je <a href="#hw">úloha 5</a>. Termín je 17.12.</p>
+<p><b>Úloha 1.</b> Dokaž, že graf se dá obarvit dvěma barvami, právě když je bipartitní.</p>
+<p><b>Úloha 2.</b> V Chorvatsku je <var>n</var>&nbsp;měst a <var>m</var>&nbsp;dvojic z nich je spojených přímou dálnicí. Dálnice tvoří souvislou síť a nekřižují se. To je ale problém pro divokou zvěř, která nemůže projít z jedné strany dálnice na druhou. Kolik nejméně mostů je potřeba postavit přes dálnice, aby se zvířata mohli dostat odkudkoliv kamkoliv?</p>
+<p><b>Úloha 3.</b> Graf nazveme <var>d</var>-degenerovaný, pokud umíme jeho vrcholy uspořádat tak, že každý vrchol má nejvíc <var>d</var> hran do vrcholů před ním. Dokaž, že <var>d</var>-degenerovaný graf umíme obarvit <var>d</var>&nbsp;+&nbsp;1 barvami.</p>
+<p><b>Úloha 4.</b> Máme tři domy a zdroj vody, plynu a elektřiny. Každý dům je potřeba spojit s každým zdrojem. Dokaž, že nějaká dvě různá spojení budou v nějakém bodě vést přímo nad sebou.</p>
+<p id="hw"><b>Úloha 5.</b> Dokaž, že rovinný graf na <var>n</var>&nbsp;vrcholech bez trojcyklů má nejvíc 2<var>n</var>&nbsp;&minus;&nbsp;4 hran.</p>
+<p><b>Úloha 6.</b> Ostrov je rozdělen na několik souvislých zemí, z nichž každá sousedí s mořem. Dokaž (bez použití věty o 4 barvách), že umíme země obarvit 4 barvami, aby nesousedily dvě země stejné barvy.</p>
+<p><b>Úloha 7.</b> Na kružnici si zvolíme <var>n</var> bodů a každou dvojici z nich spojíme úsečkou (tak, že se žádné tři úsečky neprotínají v jednom bodě). Na kolik oblastí rozdělí kruh tyto úsečky?</p>
+<p><b>Úloha 8.</b> &#127798; Chceme obarvit vrcholy i hrany úplného grafu na <var>n</var> vrcholech, aby všechny vrcholy měly různou barvu, každá hrana měla jinou barvu než oba její koncové vrcholy a všechny hrany u jednoho vrcholu měly různou barvu. Kolik nejméně barev je na to potřeba?</p>
+<p><b>Úloha 9.</b> &#127798; Šílený fyzik objevil novou částici, <i>imon</i>. Některé částice imonů jsou <i>provázané</i> a každý imon může být provázaný s více imony. Fyzik může vykonávat tyto operace:</p>
+<ul>
+<li>Pokud je imon provázaný s lichým počtem imonů, může ho fyzik zničit.</li>
+<li>Fyzik může každý imon zdvojit, čímž pro každý imon <var>i</var> vytvoří nový imon <var>i&prime;</var>, který bude provázán s <var>i</var>. Dva imony <var>i&prime;</var> a <var>j&prime;</var> budou provázány
+právě tehdy, když byly provázaný <var>i</var> a <var>i</var>.</li>
+</ul>
+<p>Dokaž, že fyzik použitím těchto operací umí docílit, aby žádné dva imony nebyly provázány. <a href="https://www.imo-official.org/assets/documents/problems/2013/IMO2013SL.pdf">(IMO shortlist 2013 C3)</a></p>
+<h2>Opakování</h2>
+<p><b>Úloha 10.</b> Jsou tyto posloupnosti skóre nějakého grafu?</p>
+<ol type="a">
+	<li>1, 1, 2, 3, 5, 5, 5</li>
+	<li>1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 3, 3</li>
+</ol>
+<p><b>Úloha 11.</b> Které dvojice z těchto grafů jsou izomorfní?</p>
+<figure>
+	<img style="width: 210px" src="10_grafy.png"/>
+</figure>
+<p><b>Úloha 12.</b> Dokaž, že mezi 10 lidmi s různými výškami a váhami můžeme najít 4 takové, že buď čím jsou vyšší, tím jsou těžší, nebo čím jsou vyšší, tím jsou lehčí.</p>
+<h2>Hinty</h2>
+<div class="condensed">
+<p><b>Hint 2.</b> Postavit most je to samé jako odstránit hranu. Jinak Eulerův vzorec.</p>
+<p><b>Hint 3.</b> Obarvuj postupně zleva a vždy použij libovolnou barvu, která není obsazená.</p>
+<p><b>Hint 4.</b> Použij větu z přednášky.</p>
+<p><b>Hint 5.</b> Uprav důkaz té verze, kde můžou být i trojúhelníky, což se dokazovalo na přednášce.</p>
+<p><b>Hint 6.</b> Obarvi mapu i s mořem.</p>
+<p><b>Hint 7.</b> Uvažuj graf, kde vrcholy jsou průsečíky úseček a hrany jsou části úseček mezi průsečíky. Spočítej, kolik je čeho, a použij Eulerův vzorec.</p>
+<p><b>Hint 8.</b> Vyjde to různě pro sudá a lichá <var>n</var>. V jednom případě stačí <var>n</var> barev: obarvi &bdquo;rovnoběžky&ldquo; stejnou barvou. Ve druhém případě dokaž, že <var>n</var> barev nestačí, tím že spočítáš, kolik by muselo být hran. Na konstrukci pak stačí použít tu pro <var>n</var>&nbsp;+&nbsp;1.</p></div></body>
+</html>
