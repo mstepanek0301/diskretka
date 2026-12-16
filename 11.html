@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<title>Opakování a Ramseyho věty &ndash; cvičení z diskrétní matematiky</title>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<p><a href="index.html">Diskrétní matematika</a><br/>11. cvičení &ndash; 17.12.2026</p>
+<h1>Opakování a Ramseyho věty</h1>
+<p><b>Úloha 1.</b> Kolik je uspořádaných dvojic množin <var>A</var>&nbsp;a&nbsp;<var>B</var> takových, že <var>A</var>&nbsp;&subseteq; <var>B</var>&nbsp;&subseteq; {1, 2, &hellip; <var>n</var>}?</p>
+<p><b>Úloha 2.</b> Kolik je možností, jak rozmístit 64 pexesových karet (32&nbsp;párů) do&nbsp;čtverce 8&nbsp;&times;&nbsp;8?</p>
+<p><b>Úloha 3.</b> Kolik je způsobů, jak postavit věž z 5&nbsp;zelených, 4&nbsp;červených a 3&nbsp;modrých kostek?
+<p><b>Úloha 4.</b> Kolika způsoby se dá rozestavit postavičky 5&nbsp;vodníků a 7&nbsp;čarodějnic do&nbsp;kruhu? Jednotliví vodníci a čarodějnice jsou navzájem nerozeznatelní.</p>
+<p><b>Úloha 5.</b> V sáčku je 10&nbsp;černých a 20&nbsp;černých kuliček. Náhodně vybereme 7&nbsp;kuliček. Jaká je pravděpodobnost, že vybereme právě 3&nbsp;černé, (a)&nbsp;pokud kuličky do&nbsp;sáčku nevracíme, (b)&nbsp;pokud vybíráme kuličky po&nbsp;jedné a pokaždé ji do&nbsp;sáčku hned vrátíme?</p>
+<p><b>Úloha 6.</b> Kolika způsoby se dá postavit do řady 5&nbsp;Čechů, 4&nbsp;Slováky a 3&nbsp;Ukrajince tak, aby příslušníci žádného národu netvořili jen jeden souvislý úsek?</p>
+<p><b>Úloha 7.</b> Kolik existuje pořadí písmen A, B, D, E, I, K, M, N, R, Ů, Z takových, že po vynechání některých písmen nevznikne ani jedno ze slov (a)&nbsp;BAR, DEN, RAZIE, (b)&nbsp;ARZEN, DRAK, DŮM, DŮRAZ?</p>
+<p><b>Úloha 8.</b> Existuje 3-regulární rovinný graf, který obsahuje (a)&nbsp;právě 12&nbsp;šestiúhelníkových stěn (a&nbsp;žádné další), (b)&nbsp;právě 12&nbsp;pětiúhelníkových stěn, (c) jednu dvacetiúhelníkovou stěnu a deset pětiúhelníkových stěn?</p>
+<p><b>Úloha 9.</b> Kolik existuje různých obarvení stromu na <var>n</var>&nbsp;vrcholech <var>k</var>&nbsp;barvami?</p>
+<p><b>Úloha 10.</b> Kolik existuje na <var>n</var>&nbsp;prvcích různých (a)&nbsp;relací, (b)&nbsp;reflexivních relací, (c)&nbsp;symetrických relací, (d)&nbsp;antisymetrických relací, (e)&nbsp;částečných uspořádání?</p>
+<h2>Ramseyho věty</h2>
+<p><b>Úloha 11.</b> Dokaž, že když obarvíme hrany úplného grafu na 6&nbsp;vrcholech červeně a modře, tak tam bude červený nebo modrý trojcyklus.</p>
+<p><b>Věta.</b> (Ramsey) Pro každé&nbsp;<var>k</var> existuje dostatečně velké&nbsp;<var>n</var>, že když obarvíme hrany úplného grafu na <var>n</var>&nbsp;vrcholech červeně a modře, tak tam bude jednobarevný úplný podgraf velikosti&nbsp;<var>k</var>.</p>
+<p><b>Úloha 12.</b> Pro <var>N</var>&nbsp;&in;&nbsp;&naturals; označme <var>K</var><sub><var>N</var></sub> úplný graf na <var>N</var>&nbsp;vrcholech. Která z&nbsp;následujících tvrzení jsou pravdivá?</p>
+<ol type="a">
+	<li>Pro každé dostatečně velké <var>N</var>&nbsp;&in;&nbsp;&naturals; platí, že kdykoliv obarvíme hrany&nbsp;<var>K</var><sub><var>N</var></sub> dvěma barvami, tak
+bude existovat jednobarevný úplný podgraf na 10&nbsp;vrcholech.</li>
+	<li>Pro každé dostatečně velké <var>N</var>&nbsp;&in;&nbsp;&naturals; platí, že kdykoliv obarvíme hrany&nbsp;<var>K</var><sub><var>N</var></sub> dvěma barvami, tak
+bude existovat jednobarevný podgraf <var>K</var><sub>10,10</sub> na 20&nbsp;vrcholech.</li>
+	<li>Pro každé dostatečně velké <var>N</var>&nbsp;&in;&nbsp;&naturals; platí, že kdykoliv obarvíme hrany&nbsp;<var>K</var><sub><var>N</var></sub> dvěma barvami, tak
+bude existovat jednobarevný úplný podgraf na 10&nbsp;vrcholech, <strong>který obsahuje vrchol číslo 1.</strong></li>
+	<li>Pro každé dostatečně velké <var>N</var>&nbsp;&in;&nbsp;&naturals; platí, že kdykoliv obarvíme hrany&nbsp;<var>K</var><sub><var>N</var></sub> dvěma barvami, tak
+bude existovat jednobarevný úplný podgraf na 10&nbsp;vrcholech, <strong>jehož každý vrchol je mocnina dvojky.</strong></li>
+	<li>Pro každé dostatečně velké <var>N</var>&nbsp;&in;&nbsp;&naturals; platí, že kdykoliv obarvíme hrany&nbsp;<var>K</var><sub><var>N</var></sub> <strong>a smyčky</strong> dvěma barvami, tak
+bude existovat jednobarevný úplný podgraf na 10&nbsp;vrcholech (i se smyčkami).</li>
+</ol>
+<p><b>Úloha 12.</b> Hrany grafu&nbsp;<var>K</var><sub>9</sub> jsou obarveny červeně a modře. Dokaž, že je tam buď modrý trojúhelník nebo červený čtyřcyklus.</p>
+<p><b>Úloha 13.</b> Dokaž, že pro libovolné přirozené <var>k</var> a <var>l</var> platí</p>
+<div class="math">
+	<var>R</var>(<var>k</var>,&nbsp;<var>l</var>) &leq;
+	<table class="brackets">
+		<tr><td><var>k</var> + <var>l</var> &minus; 2</td></tr>
+		<tr><td><var>k</var> &minus; 1</td></tr>
+	</table>.
+</div>
+<h2>Zdroje</h2>
+<p>Opakování: <a href="https://kam.mff.cuni.cz/~fiala/index.shtml.cs">Fialovy cvika</a>, Ramseyho věty: <a href="https://sites.google.com/view/pepa-tkadlec/teaching/past-teaching/kag2324c1">cvika Pepy Tkadlece z Kombinatoriky a grafů</a></p>
+</body>
+</html>
